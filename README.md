@@ -47,7 +47,7 @@ An analytics project demonstrating sales analysis, data modelling, and interacti
 ### Electric Vehicle Analytics Dashboard
 An exploration of electric vehicle industry data, trends, and insights.
 
-### ERPNext Digital Transformation — Naturelite Paints
+### ERPNext Digital Transformation - Naturelite Paints
 **Ongoing.** An ERP implementation initiative to digitise business processes and establish an integrated enterprise management system.
 
 More work, including Vendor Performance Analytics and HR Analytics, is available in my [GitHub repositories](https://github.com/rawther-007).
